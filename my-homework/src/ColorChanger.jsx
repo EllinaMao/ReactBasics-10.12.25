@@ -4,7 +4,6 @@ import React from 'react'
 class ColorChanger extends React.Component {
     constructor(props) {
         super()
-        this.handleColorChange = this.handleColorChange.bind(this);
         this.state = {
             backgroundColor: 'transparent'
         };
@@ -20,7 +19,7 @@ class ColorChanger extends React.Component {
         const { backgroundColor } = this.state;
 
         return (
-            <div className="color-changer">
+            <div className="color-changer" style={{ backgroundColor: backgroundColor, padding: '20px', border: '1px solid black' }}>
                 <form>
                     <label><strong>Choose a background color: </strong>
                     <select onChange={this.handleColorChange}>
@@ -29,8 +28,6 @@ class ColorChanger extends React.Component {
                         })}
                     </select></label>
                 </form>
-                <div className="imChanging" style={{ backgroundColor: backgroundColor, height: '100px', width: '100px', borderRadius: '50%' }}></div>
-
             </div>
         )
     }

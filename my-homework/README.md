@@ -1,16 +1,29 @@
 # React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+code writen on react + vite. 
+if project didnt opening - download packages with
+npm i
 
-Currently, two official plugins are available:
+if nmp run dev cant find folder - check with ls or dir folder and with cd chage on project folder
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## main task
 
-## React Compiler
+Создайте компонент ColorChanger, который позволяет пользователю выбирать цвет из списка, и изменять цвет фона компонента на выбранный. Компонент должен использовать this.props и this.state.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## extra tasks
 
-## Expanding the ESLint configuration
+1. Создайте классовый компонент Counter. Он должен иметь состояние count, инициализированное значением 0. Компонент должен отображать текущее значение count. 
+{Counter.jsx}
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+2. Используя компонент Counter из предыдущей задачи, добавьте кнопку с текстом "Увеличить". Реализуйте обработчик события onClick для кнопки, который увеличивает значение count в состоянии на 1 при каждом нажатии.
+{Counter.jsx}
+
+3. Создайте функциональный компонент ButtonWithLimit, который принимает свойство limit (число). Компонент также имеет состояние clicks (количество нажатий), начиная с 0.
+Кнопка должна увеличивать clicks на 1, пока clicks не станет равным limit. После достижения лимита кнопка должна стать неактивной (disabled).
+{ButtonWithLimit.jsx}
+
+4. Создайте классовый компонент DataLoader. Используйте метод жизненного цикла componentDidMount() для имитации загрузки данных, например, с помощью setTimeout. Измените состояние isLoading с true на false через 2 секунды. Пока isLoading равно true, отображайте "Загрузка...", а затем "Данные загружены!".
+{DataLoader.jsx}
+
+5. Создайте классовый компонент OptimizedCounter, похожий на Counter. Добавьте кнопку "Обновить". Используйте метод жизненного цикла shouldComponentUpdate(nextProps, nextState). Сделайте так, чтобы компонент обновлялся только в том случае, если новое значение count четное. Нажатие на кнопку "Обновить" должно увеличивать count на 1.
+{OptimizedCounter.jsx}
