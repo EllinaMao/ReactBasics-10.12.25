@@ -20,16 +20,16 @@ function BuildBody(props) {
       <h1>Main Task with changing background color</h1>
       <ColorChanger colors={props.colors} />
       <hr />
-      <h1>Extra task 1 and 2 Click counter</h1>
+      <h2>Extra task 1 and 2 Click counter</h2>
       <Counter />
       <hr/>
-      <h1>Extra task 3 You can click limited times!</h1>
+      <h2>Extra task 3 You can click limited times!</h2>
       <ButtonWithLimit limit={5} />
       <hr/>
-      <h1>Extra task 4 I'm loading 2 seconds</h1>
+      <h2>Extra task 4 I'm loading 2 seconds</h2>
       <DataLoader />  
       <hr />
-      <h1>Extra task 5 Click two times!</h1>
+      <h2>Extra task 5 Click two times!</h2>
       <OptimizedCounter />
     </div>
     
